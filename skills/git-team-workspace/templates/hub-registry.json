@@ -1,0 +1,57 @@
+{
+  "schema": "ic-hub.registry.v1",
+  "hub": {
+    "hub_root": "/absolute/path/to/hub",
+    "main_repo": "/absolute/path/to/hub/main-repo",
+    "protected_branch": "main",
+    "worktree_root": "/absolute/path/to/hub/worktrees",
+    "integration_dir": "/absolute/path/to/hub/worktrees/_integration",
+    "artifact_store": "/absolute/path/to/hub/.ic-hub/artifacts",
+    "local_repos_dir": "/absolute/path/to/hub/local-repos",
+    "commit_policy": "conventional-commits-1.0.0 + Team-ID trailer"
+  },
+  "teams": {
+    "T-YYYYMMDD-NN": {
+      "requirement_id": "REQ-XXX",
+      "requirement_title": "",
+      "status": "created",
+      "phase": "phase-0",
+      "gate": "",
+      "branch": "ic/T-YYYYMMDD-NN",
+      "worktree": "/absolute/path/to/hub/worktrees/T-YYYYMMDD-NN",
+      "base_sha": "",
+      "owned_paths": [],
+      "current_round": 0,
+      "candidate_sha": null,
+      "accepted_code_sha": null,
+      "h1_record_sha": null,
+      "merged_main_sha": null,
+      "compatibility": {
+        "main_sha": null,
+        "candidate_sha": null,
+        "compatible": null,
+        "checked_at": null
+      },
+      "tags": [],
+      "local_deps": [
+        {
+          "name": "local-ip-block",
+          "path": "/absolute/path/to/hub/local-repos/local-ip-block",
+          "commit": "",
+          "dirty": false,
+          "diff_fingerprint": null
+        }
+      ],
+      "threads": [],
+      "superseded_by": null,
+      "termination": null,
+      "created_at": "",
+      "updated_at": "",
+      "closed_at": null
+    }
+  },
+  "locks": {
+    "main-merge": null,
+    "paths": {}
+  }
+}

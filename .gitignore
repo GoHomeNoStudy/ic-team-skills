@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated demo Hub (contains nested Git repos and machine-specific absolute paths)
+/demo/hub/
+
+# Local agent skill installs (copies of skills/, not repository source)
+.opencode/
+.claude/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

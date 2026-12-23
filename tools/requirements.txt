@@ -1,0 +1,11 @@
+# IC Team Viewer —— 运行时依赖
+
+# 运行 IC Team Viewer 只需要 Python 3.10+ 自带的解释器与标准库：
+#   - tkinter / ttk（Windows 官方 Python 自带；Linux 需安装系统包 python3-tk）
+#   - 其余为标准库模块（pathlib、re、json、subprocess、threading、queue 等）
+#
+# 本工具没有第三方运行时依赖，因此下面不列出任何必装包。
+# 可直接执行：python -m pip install -r tools/requirements.txt
+#
+# 仅文档/截图脚本（非工具运行所需）可能用到：
+# Pillow>=11.0

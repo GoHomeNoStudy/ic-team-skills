@@ -1,0 +1,16 @@
+# <type>(<scope>): <imperative summary, <=72 chars, no period>
+#
+# Why / what changed and impact (wrap ~72 cols):
+#
+#
+# Required trailer:
+# Team-ID: <team-id>
+# Recommended when applicable:
+# IC-Thread: <T-ARC-01 | T-REV-01 | ...>
+# IC-Round: <R1 | R2 | R3>
+# IC-Gate: <H0 | G1 | G2 | H1>
+# Refs: <FR-01 | BUG-003 | R-02 | CR-01>
+# Signed-off-by: <Name> <email>        (if DCO applies)
+#
+# Rules: Conventional Commits 1.0.0; no force-push/rebase on gated branches;
+# never stage .ic-hub, worktrees, raw artifacts, large files, or secrets.
